@@ -10,7 +10,6 @@
  * wrapper program. We simply return 0 to indicate success.
  */
 int main(void) {
-    // No I/O required. Exit successfully.
-    (void)printf(); // keep stdio linked; prints nothing
+    // No I/O required.
     return 0;
 }
